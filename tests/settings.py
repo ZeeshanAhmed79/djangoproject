@@ -4,7 +4,7 @@ INSTALLED_APPS = [
     "django.contrib.auth",
     "django.contrib.contenttypes",
     # Replace "your_app" with the actual Django app name
-    "CtrlAltZee",
+    "django",
 ]
 
 DATABASES = {
