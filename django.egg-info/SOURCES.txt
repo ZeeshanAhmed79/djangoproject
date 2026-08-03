@@ -1,0 +1,8 @@
+LICENSE.md
+README.md
+pyproject.toml
+django.egg-info/PKG-INFO
+django.egg-info/SOURCES.txt
+django.egg-info/dependency_links.txt
+django.egg-info/top_level.txt
+tests/test_basic.py

@@ -1,14 +1,17 @@
-SECRET_KEY = "test"
+SECRET_KEY = "test-secret-key"
+
 INSTALLED_APPS = [
-    "django.contrib.contenttypes",
     "django.contrib.auth",
-    "django",  # IMPORTANT: replace with your actual app name
+    "django.contrib.contenttypes",
+    # Replace "your_app" with the actual Django app name
+    "CtrlAltZee",
 ]
+
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.sqlite3",
         "NAME": ":memory:",
     }
 }
-# testing
+
 USE_TZ = True
